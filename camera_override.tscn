@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bjegklvb7lceq"]
+
+[ext_resource type="Script" uid="uid://fl8fvu71lphd" path="res://camera_override.gd" id="1_mcxll"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f2g7c"]
+size = Vector2(1037, 1143)
+
+[node name="Camera_override" type="Area2D" unique_id=1669097831]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_mcxll")
+camera_direction = Vector2i(1, -1)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1372377060]
+offset_left = -520.0
+offset_top = -570.0
+offset_right = 515.0
+offset_bottom = 787.0
+color = Color(1, 1, 1, 0.14509805)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=998281412]
+position = Vector2(1.5, 6.5)
+shape = SubResource("RectangleShape2D_f2g7c")

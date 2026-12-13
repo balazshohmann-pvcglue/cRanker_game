@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://3avjsd6tc7py"]
+
+[ext_resource type="Script" uid="uid://bjq74i4rrn1xh" path="res://crank.gd" id="1_bktix"]
+[ext_resource type="Texture2D" uid="uid://b7kj5hxg0atj0" path="res://Visuals/Windup_sheet.png" id="2_66x42"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_f2g7c"]
+radius = 75.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ak333"]
+atlas = ExtResource("2_66x42")
+region = Rect2(0, 0, 351, 445)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_peh6c"]
+atlas = ExtResource("2_66x42")
+region = Rect2(2106, 0, 351, 445)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dtrl4"]
+atlas = ExtResource("2_66x42")
+region = Rect2(2808, 0, 351, 445)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sdo8w"]
+atlas = ExtResource("2_66x42")
+region = Rect2(3510, 0, 351, 445)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yyc2g"]
+atlas = ExtResource("2_66x42")
+region = Rect2(4212, 0, 351, 445)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pumi4"]
+atlas = ExtResource("2_66x42")
+region = Rect2(6318, 0, 351, 445)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iinxi"]
+atlas = ExtResource("2_66x42")
+region = Rect2(7020, 0, 351, 445)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kc3xc"]
+atlas = ExtResource("2_66x42")
+region = Rect2(7722, 0, 351, 445)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_f2g7c"]
+animations = [{
+"frames": [{
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_ak333")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_peh6c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dtrl4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sdo8w")
+}, {
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_yyc2g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pumi4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iinxi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kc3xc")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="Crank" type="Area2D" unique_id=566688448]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_bktix")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=521006851]
+shape = SubResource("CircleShape2D_f2g7c")
+debug_color = Color(1, 0.90000004, 0, 0.41960785)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1661187241]
+position = Vector2(-11.000011, -7.0000076)
+scale = Vector2(0.43233618, 0.4323362)
+sprite_frames = SubResource("SpriteFrames_f2g7c")
+autoplay = "default"
+frame_progress = 0.7145577

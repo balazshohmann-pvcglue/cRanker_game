@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://ps52r22270dm"]
+
+[ext_resource type="Texture2D" uid="uid://c57oqt2mm6aop" path="res://Visuals/Crank_Timer-ezgif-split/Crank_Timer-png-frames/color_1.png" id="1_o6fnk"]
+[ext_resource type="Texture2D" uid="uid://cqvhqcpwaw7dd" path="res://Visuals/Timer_sheet.png" id="1_qdhxh"]
+[ext_resource type="Script" uid="uid://eqqhrdlpagid" path="res://timer.gd" id="2_ye2uk"]
+[ext_resource type="Texture2D" uid="uid://cih3u175wcit1" path="res://Visuals/Crank_Timer-ezgif-split/Crank_Timer-png-frames/frame_047.png" id="4_mxtnu"]
+
+[node name="UI" type="Node2D" unique_id=383225256]
+script = ExtResource("2_ye2uk")
+
+[node name="Timer" type="TextureProgressBar" parent="." unique_id=1579443642]
+offset_left = 100.0
+offset_top = -75.0
+offset_right = 1600.0
+offset_bottom = 725.0
+scale = Vector2(0.5, 0.5)
+max_value = 10.0
+step = 0.1
+value = 10.0
+fill_mode = 5
+texture_progress = ExtResource("1_o6fnk")
+
+[node name="Clock" type="Sprite2D" parent="." unique_id=1865496480]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_qdhxh")
+region_enabled = true
+region_rect = Rect2(9000, 4000, 1500, 800)
+
+[node name="Key" type="Sprite2D" parent="." unique_id=1914632123]
+position = Vector2(225, 48)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_mxtnu")
+
+[node name="TV" type="Sprite2D" parent="." unique_id=1065380524]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_qdhxh")
+region_enabled = true
+region_rect = Rect2(0, 0, 1500, 800)
+
+[node name="Name" type="Sprite2D" parent="." unique_id=975120591]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_qdhxh")
+region_enabled = true
+region_rect = Rect2(3000, 0, 1500, 800)
+
+[node name="Screen" type="Sprite2D" parent="." unique_id=368619144]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_qdhxh")
+region_enabled = true
+region_rect = Rect2(6000, 0, 1500, 800)
+
+[node name="Egyes" type="Sprite2D" parent="." unique_id=608025853]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_qdhxh")
+region_enabled = true
+region_rect = Rect2(3000, 2400, 1500, 800)
+
+[node name="Tizes" type="Sprite2D" parent="." unique_id=1707750565]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_qdhxh")
+region_enabled = true
+region_rect = Rect2(3000, 2400, 1500, 800)

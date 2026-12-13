@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://ce0o3c16g5bs"]
+
+[ext_resource type="Shader" uid="uid://c0teo8yqn5uy7" path="res://safe.gdshader" id="1_4n8bi"]
+[ext_resource type="Script" uid="uid://yr7yds7hud7m" path="res://safe_area.gd" id="1_x7pla"]
+[ext_resource type="Texture2D" uid="uid://bcmxapaln4x4y" path="res://Visuals/Safe.png" id="2_x7pla"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f2g7c"]
+size = Vector2(1174, 979)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1akjo"]
+shader = ExtResource("1_4n8bi")
+shader_parameter/safe_pattern = ExtResource("2_x7pla")
+shader_parameter/horizontal_padding = 0.30000001425
+shader_parameter/fill_color = Color(0.20294914, 0.74167335, 0.8868455, 0.2)
+shader_parameter/text_color = Color(0.2581, 0.7530883, 0.89, 0.43529412)
+shader_parameter/border_color = Color(0.20470001, 0.7415183, 0.89, 0.7137255)
+shader_parameter/zone_size = Vector2(1183, 987)
+shader_parameter/scroll_speed = -0.15
+shader_parameter/text_scale = 0.5
+shader_parameter/border_width = 20.0
+shader_parameter/wave_amplitude = 5.0
+shader_parameter/wave_frequency = 0.02
+shader_parameter/wave_speed = 1.5
+
+[node name="Safe_area" type="Area2D" unique_id=538116468]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_x7pla")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2106271812]
+position = Vector2(232, 146.5)
+shape = SubResource("RectangleShape2D_f2g7c")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1236301847]
+material = SubResource("ShaderMaterial_1akjo")
+offset_left = -359.0
+offset_top = -347.0
+offset_right = 824.0
+offset_bottom = 640.0

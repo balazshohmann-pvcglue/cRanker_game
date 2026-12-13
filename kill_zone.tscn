@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bb8b1vrq2ekpq"]
+
+[ext_resource type="Script" uid="uid://b0wl48lw7oe6d" path="res://kill_zone.gd" id="1_tuh0n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f2g7c"]
+size = Vector2(98, 90)
+
+[node name="Kill_zone" type="Area2D" unique_id=1135590774]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_tuh0n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1304136893]
+shape = SubResource("RectangleShape2D_f2g7c")
+debug_color = Color(1, 0, 0.016666412, 0.41960785)

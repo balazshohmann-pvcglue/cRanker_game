@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d4mie55prrd4w"
+path="res://.godot/imported/Oszlop - dszem 1B (fast thingy loopin).mp3-c6f152181a03caea698b8b9a95fd8a25.mp3str"
+
+[deps]
+
+source_file="res://Sounds/Oszlop - dszem 1B (fast thingy loopin).mp3"
+dest_files=["res://.godot/imported/Oszlop - dszem 1B (fast thingy loopin).mp3-c6f152181a03caea698b8b9a95fd8a25.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dtr0stxjk4f6c"]
+
+[ext_resource type="Script" uid="uid://bhn4wujon65lr" path="res://dialogue_trigger.gd" id="1_mui1w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f2g7c"]
+size = Vector2(200, 200)
+
+[node name="Dialogue_trigger" type="Area2D" unique_id=321658032]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_mui1w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=278416224]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_f2g7c")
+debug_color = Color(0.668027, 0.5108055, 0, 0.41960785)

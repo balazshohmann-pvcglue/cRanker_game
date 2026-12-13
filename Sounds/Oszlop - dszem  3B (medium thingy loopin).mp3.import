@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b17hpj0fkb62s"
+path="res://.godot/imported/Oszlop - dszem  3B (medium thingy loopin).mp3-8d5a5ca2c1ed80b186ae7f6aa25d4559.mp3str"
+
+[deps]
+
+source_file="res://Sounds/Oszlop - dszem  3B (medium thingy loopin).mp3"
+dest_files=["res://.godot/imported/Oszlop - dszem  3B (medium thingy loopin).mp3-8d5a5ca2c1ed80b186ae7f6aa25d4559.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
